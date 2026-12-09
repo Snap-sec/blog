@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The Role of Automation in Modern Vulnerability Management"
-author: SNAPSEC
+author: snapsec
 categories: [Vulnerability Management, Pentesting]
 description: "What to automate after a pentest and what to leave to people: intake, routing, ticketing, false positive screening, and where judgment still matters."
 image: assets/images/23/automation-feature.png
