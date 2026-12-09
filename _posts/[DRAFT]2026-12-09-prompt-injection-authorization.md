@@ -3,7 +3,7 @@ layout: post
 title: "Prompt Injection Is an Authorization Problem"
 author: snapsec
 categories: [AI Security, Pentesting]
-assets/images/23/prompt_injection_feature_image.png
+image: assets/images/23/prompt_injection_feature_image.png
 description: "Why prompt filters can't stop prompt injection in AI agents, and the server-side authorization controls that do: session identity, scoped credentials, policy checks and bound confirmations."
 ---
 
