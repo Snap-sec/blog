@@ -185,11 +185,11 @@ On one server, these checks are easy. Across dozens of servers owned by differen
 
 Scanner and pentest findings land in the Vulnerability Feed, with one row per affected server and an owner on each:
 
-![Vulnerability Feed in a UniRisk demo workspace with example NemesIIS, CVE-2026-105519 and IIS2Bleed findings](/assets/images/nemesiis/nemesiis-unirisk-feed.png)
+![Vulnerability Feed in a UniRisk demo workspace with example NemesIIS, CVE-2026-105519 and IIS2Bleed findings](/assets/images/nemesiis-unirisk-feed.png)
 
 False Positive Analysis can screen out servers where classic ASP.NET isn't installed by suggesting a verdict, which a reviewer approves with the Check 1 output as evidence. True Risk puts internet-facing, KEV-listed findings first, using weights you set:
 
-![True Risk settings in a UniRisk demo workspace: CVSS, exposure, SLA and KEV weighted at 25% each](/assets/images/nemesiis/nemesiis-unirisk-truerisk.png)
+![True Risk settings in a UniRisk demo workspace: CVSS, exposure, SLA and KEV weighted at 25% each](/assets/images/nemesiis-unirisk-truerisk.png)
 
 A campaign in Remediation Tracks holds every NemesIIS finding with one definition of done: both updates, a reboot and key rotation. Servers that can't reboot yet stay open, a decision to wait goes through Risk Acceptance with an owner, and nothing closes as Resolved until it passes Re-test.
 
