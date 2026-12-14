@@ -4,6 +4,7 @@ title: "NemesIIS: How to Tell If You're Exposed, Patched, or Already Hit"
 author: snapsec
 categories: [Vulnerability Management, Incident Response]
 description: "NemesIIS (CVE-2026-142748) and CVE-2026-105519 need two separate updates and a reboot, and patching doesn't change stolen machine keys. Four checks: exposure, reachability, patch state and signs of compromise."
+image: assets/images/23/nemesiis-feature.png
 ---
 
 NemesIIS (CVE-2026-142748) is pre-authentication remote code execution in classic ASP.NET on IIS. One HTTP request is enough, a default install is vulnerable, and exploitation started less than a day after a public proof of concept. Ransomware crews followed within days.
