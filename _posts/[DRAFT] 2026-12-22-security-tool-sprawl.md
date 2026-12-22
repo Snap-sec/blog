@@ -66,8 +66,6 @@ We built the Snapsec Suite around four jobs, with each product picking up where 
 
 Everything starts with knowing what's exposed. Xpose maps the external attack surface and keeps the count honest: total assets, subdomains, what's live and what has open ports, with open exposures broken down by severity. Each exposure can be escalated as a ticket straight from the list, so it doesn't stall in a screen nobody opens.
 
-![Xpose dashboard showing 3,073 assets, 1,161 subdomains, 1,024 assets with open ports and 1,283 open exposures broken down by severity](/assets/images/tool-sprawl-xpose.png)
-
 This is where the first gap starts to close. Instead of three tools each holding their own idea of what's out there, Xpose gives you one discovered list of external hosts, which is exactly what question 1 asks for.
 
 ![Xpose Exposures list with each exposure, the affected host or IP, severity, state and a linked VM ticket](/assets/images/tool-sprawl-xpose-list.png)
@@ -78,8 +76,6 @@ But a list of exposed hosts is only half of the first gap. The same host still n
 
 AssetIQ is where the asset register lives, and it fills itself from sources you already use. Xpose discoveries flow in directly. Adapters pull from certificate transparency logs, Censys, Postman collections, Swagger specs and cloud providers like Oracle Cloud. In one workspace we looked at, 530 of 719 assets came straight from Xpose, so the attack surface and the asset register were the same list. That finishes the job on the first gap: the hostname, the IP and the cloud resource land in one register instead of three.
 
-![AssetIQ Integrations page with adapters for CRT, Postman, Oracle Cloud Infrastructure, Censys, HackerTarget and Swagger](/assets/images/tool-sprawl-assetiq.png)
-
 It also closes the second gap. Every asset carries a type, a lifecycle state, its open vulnerabilities and an accountable owner, so a finding always has a home. Filter by owner and the assets nobody claims show up fast, which answers question 2 without an export. Unowned assets are where shadow IT hides, and that gets its own post next.
 
 ![AssetIQ asset inventory with an accountable owner on every asset, plus filters for owner, lifecycle status, environment and discovery source](/assets/images/tool-sprawl-assetiq-owners.png)
@@ -89,8 +85,6 @@ Once every asset has a record and an owner, you can test it properly, and that's
 ### 03 Test: Strike
 
 Strike runs AI pentesting, infrastructure scanning, cloud security and code security checks. It connects to the places your assets actually live, including Google Cloud, AWS, Azure, Oracle Cloud, GitHub, GitLab, Bitbucket and Cloudflare, so tests run against real inventory rather than a list someone typed up. If you're planning an assessment, our guide to [managing pentests](/manage-pentests/) walks through the setup.
-
-![Strike Integrations page with connections for Google Cloud Platform, Amazon Web Services, Microsoft Azure, Oracle Cloud, GitHub, GitLab, Cloudflare, Hostinger and Bitbucket](/assets/images/tool-sprawl-strike.png)
 
 This is where the copy-and-paste gap closes. Findings arrive as data, not as a PDF, in one list you can sort and filter by severity, status, project or CWE. Nobody retypes the endpoint, the evidence or the steps to reproduce, so the answer to question 3 drops to zero manual steps.
 
@@ -107,8 +101,6 @@ First, the fourth gap: severity that doesn't add up. True Risk scores every find
 ![UniRisk True Risk settings with weights for CVSS, exposure, SLA, EPSS, KEV, asset type and business unit adding up to 100%](/assets/images/tool-sprawl-truerisk.png)
 
 Second, the work itself. A single score tells you what matters most, but engineers still need to know what to do. Remediation Tracks groups findings by the fix that closes them. "Upgrade nodemailer to 10.0.13" is one campaign covering 15 findings, not 15 separate tickets for the same engineer.
-
-![UniRisk Remediation Tracks listing campaigns such as Upgrade nodemailer to 10.0.13 with vulnerability count, risk score and severity breakdown](/assets/images/tool-sprawl-unirisk.png)
 
 Put the four together and you have the answer to the question this post started with, from one place: Xpose shows what's exposed, AssetIQ shows who owns it, Strike shows what's actually exploitable, and UniRisk shows how risky it is and what fixes it.
 
