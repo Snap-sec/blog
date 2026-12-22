@@ -65,6 +65,8 @@ Instead of three tools each holding their own idea of what's out there, you get 
 
 ![Xpose Exposures list with each exposure, the affected host or IP, severity, state and a linked VM ticket](/assets/images/tool-sprawl-xpose-list.png)
 
+<p align="center"><em>Xpose: one list of external exposures, each with a linked ticket.</em></p>
+
 But a list of exposed hosts is only half of the first gap. The same host still needs one record, and someone has to own it.
 
 ### 02 Own: AssetIQ
@@ -74,6 +76,8 @@ AssetIQ is where the asset register lives, and it fills itself from sources you 
 It also closes the second. Every asset carries a type, a lifecycle state, its open vulnerabilities and an accountable owner, so a finding always has a home. Filter by accountable owner and the gaps show up fast, which answers question 2 without an export. Unowned assets are where shadow IT hides, and that gets its own post next.
 
 ![AssetIQ asset inventory with an accountable owner on every asset, plus filters for owner, lifecycle status, environment and discovery source](/assets/images/tool-sprawl-assetiq-owners.png)
+
+<p align="center"><em>AssetIQ: every asset with an accountable owner.</em></p>
 
 Once every asset has a record and an owner, you can test it properly, and that's where the handoff gap usually opens up.
 
@@ -85,6 +89,8 @@ This is where the copy-and-paste gap closes. Findings arrive as data, not as a P
 
 ![Strike Vulnerabilities list with severity totals and filters for severity, status, project and CWE](/assets/images/tool-sprawl-strike-findings.png)
 
+<p align="center"><em>Strike: findings arrive as data you can filter, not as a PDF.</em></p>
+
 Findings only matter once they're fixed, though.
 
 ### 04 Fix: UniRisk
@@ -94,6 +100,8 @@ Strike and UniRisk share data both ways, so a finding moves from test to trackin
 UniRisk then closes the fourth gap: severity that doesn't add up. True Risk scores every finding with one model, whatever tool found it, using weights you set for CVSS, EPSS, known exploited vulnerabilities (KEV), exposure, SLA, asset type and business unit. A "High" from a pentest and a 7.5 from a scanner end up on the same scale, so comparing teams and tracking time to remediate becomes possible. That's questions 4 and 5.
 
 ![UniRisk True Risk settings with weights for CVSS, exposure, SLA, EPSS, KEV, asset type and business unit adding up to 100%](/assets/images/tool-sprawl-truerisk.png)
+
+<p align="center"><em>UniRisk True Risk: one scoring model for findings from every tool.</em></p>
 
 A score tells you what matters most, but engineers still need to know what to do. Remediation Tracks groups findings by the fix that closes them: "Upgrade nodemailer to 10.0.13" is one campaign covering 15 findings, not 15 tickets for the same engineer.
 
