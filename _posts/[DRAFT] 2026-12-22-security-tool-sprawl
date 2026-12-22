@@ -66,9 +66,11 @@ We built the Snapsec Suite around four jobs, with each product picking up where 
 
 Everything starts with knowing what's exposed. Xpose maps the external attack surface and keeps the count honest: total assets, subdomains, what's live and what has open ports, with open exposures broken down by severity. Each exposure can be escalated as a ticket straight from the list, so it doesn't stall in a screen nobody opens.
 
+![Xpose dashboard showing 3,073 assets, 1,161 subdomains, 1,024 assets with open ports and 1,283 open exposures broken down by severity](/assets/images/tool-sprawl-xpose.png)
+
 This is where the first gap starts to close. Instead of three tools each holding their own idea of what's out there, Xpose gives you one discovered list of external hosts, which is exactly what question 1 asks for.
 
-![Xpose dashboard showing 3,073 assets, 1,161 subdomains, 1,024 assets with open ports and 1,283 open exposures broken down by severity](/assets/images/tool-sprawl-xpose.png)
+![Xpose Exposures list with each exposure, the affected host or IP, severity, state and a linked VM ticket](/assets/images/tool-sprawl-xpose-list.png)
 
 But a list of exposed hosts is only half of the first gap. The same host still needs one record, and someone has to own it.
 
@@ -80,6 +82,8 @@ AssetIQ is where the asset register lives, and it fills itself from sources you 
 
 It also closes the second gap. Every asset carries a type, a lifecycle state, its open vulnerabilities and an accountable owner, so a finding always has a home. Filter by owner and the assets nobody claims show up fast, which answers question 2 without an export. Unowned assets are where shadow IT hides, and that gets its own post next.
 
+![AssetIQ asset inventory with an accountable owner on every asset, plus filters for owner, lifecycle status, environment and discovery source](/assets/images/tool-sprawl-assetiq-owners.png)
+
 Once every asset has a record and an owner, you can test it properly, and that's where the third gap, the handoff, usually opens up.
 
 ### 03 Test: Strike
@@ -89,6 +93,8 @@ Strike runs AI pentesting, infrastructure scanning, cloud security and code secu
 ![Strike Integrations page with connections for Google Cloud Platform, Amazon Web Services, Microsoft Azure, Oracle Cloud, GitHub, GitLab, Cloudflare, Hostinger and Bitbucket](/assets/images/tool-sprawl-strike.png)
 
 This is where the copy-and-paste gap closes. Findings arrive as data, not as a PDF, in one list you can sort and filter by severity, status, project or CWE. Nobody retypes the endpoint, the evidence or the steps to reproduce, so the answer to question 3 drops to zero manual steps.
+
+![Strike Vulnerabilities list with severity totals and filters for severity, status, project and CWE](/assets/images/tool-sprawl-strike-findings.png)
 
 Testing gives you findings, though, and findings only matter once they're fixed.
 
