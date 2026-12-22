@@ -64,9 +64,9 @@ We built the Snapsec Suite around four jobs, with each product picking up where 
 
 ### 01 Find: Xpose
 
-Everything starts with knowing what's exposed. Xpose maps the external attack surface and keeps the count honest: total assets, subdomains, what's live and what has open ports, with open exposures broken down by severity. Each exposure can be escalated as a ticket straight from the list, so it doesn't stall in a screen nobody opens.
+Everything starts with knowing what's exposed. Xpose maps the external attack surface: every subdomain, IP and open port it finds, and every exposure on them, ranked by severity. Each exposure can be escalated as a ticket straight from the list, so it doesn't stall in a screen nobody opens.
 
-This is where the first gap starts to close. Instead of three tools each holding their own idea of what's out there, Xpose gives you one discovered list of external hosts, which is exactly what question 1 asks for.
+This is where the first gap starts to close. Instead of three tools each holding their own idea of what's out there, Xpose gives you one discovered list of external hosts and what's wrong with them, which is exactly what question 1 asks for.
 
 ![Xpose Exposures list with each exposure, the affected host or IP, severity, state and a linked VM ticket](/assets/images/tool-sprawl-xpose-list.png)
 
@@ -74,9 +74,9 @@ But a list of exposed hosts is only half of the first gap. The same host still n
 
 ### 02 Own: AssetIQ
 
-AssetIQ is where the asset register lives, and it fills itself from sources you already use. Xpose discoveries flow in directly. Adapters pull from certificate transparency logs, Censys, Postman collections, Swagger specs and cloud providers like Oracle Cloud. In one workspace we looked at, 530 of 719 assets came straight from Xpose, so the attack surface and the asset register were the same list. That finishes the job on the first gap: the hostname, the IP and the cloud resource land in one register instead of three.
+AssetIQ is where the asset register lives, and it fills itself from sources you already use. Xpose discoveries flow in directly. Adapters pull from certificate transparency logs, Censys, Postman collections, Swagger specs and cloud providers like Oracle Cloud. In one workspace we looked at, 530 of 719 assets came straight from Xpose, so the attack surface and the asset register were the same list. That finishes the job on the first gap: hostnames, IPs and cloud resources land in one register instead of three tools, so there's one place to check them.
 
-It also closes the second gap. Every asset carries a type, a lifecycle state, its open vulnerabilities and an accountable owner, so a finding always has a home. Filter by owner and the assets nobody claims show up fast, which answers question 2 without an export. Unowned assets are where shadow IT hides, and that gets its own post next.
+It also closes the second gap. Every asset carries a type, a lifecycle state, its open vulnerabilities and an accountable owner, so a finding always has a home. Filter by accountable owner and the gaps show up fast, which answers question 2 without an export. Unowned assets are where shadow IT hides, and that gets its own post next.
 
 ![AssetIQ asset inventory with an accountable owner on every asset, plus filters for owner, lifecycle status, environment and discovery source](/assets/images/tool-sprawl-assetiq-owners.png)
 
@@ -86,7 +86,7 @@ Once every asset has a record and an owner, you can test it properly, and that's
 
 Strike runs AI pentesting, infrastructure scanning, cloud security and code security checks. It connects to the places your assets actually live, including Google Cloud, AWS, Azure, Oracle Cloud, GitHub, GitLab, Bitbucket and Cloudflare, so tests run against real inventory rather than a list someone typed up. If you're planning an assessment, our guide to [managing pentests](/manage-pentests/) walks through the setup.
 
-This is where the copy-and-paste gap closes. Findings arrive as data, not as a PDF, in one list you can sort and filter by severity, status, project or CWE. Nobody retypes the endpoint, the evidence or the steps to reproduce, so the answer to question 3 drops to zero manual steps.
+This is where the copy-and-paste gap closes. Findings arrive as data, not as a PDF, in one list you can sort and filter by severity, status, project or CWE. Nobody retypes the endpoint, the evidence or the steps to reproduce, so the manual steps behind question 3 mostly disappear.
 
 ![Strike Vulnerabilities list with severity totals and filters for severity, status, project and CWE](/assets/images/tool-sprawl-strike-findings.png)
 
