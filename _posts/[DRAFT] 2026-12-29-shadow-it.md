@@ -30,13 +30,15 @@ Shadow IT is any system, service or account used for work without the knowledge 
 - **Tools people sign up for themselves.** File sharing, project boards and, more and more, AI assistants. IBM's 2025 Cost of a Data Breach report found that one in five organizations had a breach linked to unapproved AI use.
 {: style="list-style: disc; padding-left: 1.4em; margin-bottom: 1.6em;"}
 
+They look different, but they have one thing in common: nobody is checking on them.
+
 ## What happens when nobody is looking
 
 An unknown asset is dangerous because of everything that doesn't happen to it. Nobody patches it, tests it or watches it.
 
-It can happen to anyone. In January 2024, Microsoft disclosed that a state-backed group had reached some of its corporate email accounts. The way in was an old test account, outside production, without multifactor authentication. A legacy test application then gave the attackers a path to the mailboxes.
+It can happen to anyone. In January 2024, Microsoft disclosed that a state-backed group had reached some of its corporate email accounts. The way in was the third kind on that list: an old test account, outside production, without multifactor authentication. A legacy test application then gave the attackers a path to the mailboxes.
 
-Attackers don't need your asset list. They look at what they can reach, and forgotten systems are often the easiest to get into.
+Attackers don't need your asset list. They look at what they can reach, and forgotten systems are often the easiest to get into. So the job is to find them first.
 
 ## A checklist you can start today
 
