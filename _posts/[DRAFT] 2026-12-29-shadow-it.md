@@ -4,7 +4,7 @@ title: "Shadow IT: The Infrastructure Your Security Team May Not Know Exists"
 author: snapsec
 categories: [Asset Management, Security Operations]
 description: "Shadow IT is rarely sabotage. It's a test server nobody switched off and a cloud account nobody mentioned. Where it hides, why it matters, and a short checklist to find it and give it an owner."
-image: assets/images/23/shadow-it-feature.png
+image: assets/images/23/shadow-it-feature.jpg
 ---
 
 > **Key takeaways**
