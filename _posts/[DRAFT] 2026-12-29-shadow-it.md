@@ -3,26 +3,26 @@ layout: post
 title: "Shadow IT: The Infrastructure Your Security Team May Not Know Exists"
 author: snapsec
 categories: [Asset Management, Security Operations]
-description: "A test server nobody switched off. A cloud account nobody mentioned. Where shadow IT hides, why it matters, and a short checklist to find it and give it an owner."
+description: "What shadow IT is, where it hides, and how to find it, check it and give it an owner. Includes a short checklist and how AssetIQ keeps your asset inventory up to date."
 image: assets/images/23/shadow-it-feature.jpg
 ---
 
 > **Key takeaways**
 >
-> - Shadow IT is technology your company relies on that security doesn't know about. Most of it starts with somebody trying to get work done.
+> - Most shadow IT starts with somebody trying to get work done, and it often goes unrecorded.
 > - No ban needed. Find it, check it and give it an owner, often enough to keep up.
 > - The assets nobody will claim are the best place to start looking.
 > {: style="list-style: disc; padding-left: 1.4em;"}
 
-Two years ago, someone in marketing needed a landing page by Friday. A developer did them a favor and set up a small cloud server. The campaign went well and ended. The developer changed jobs. The server is still running.
+Shadow IT is any system, service or account used for work that the security team doesn't know about. If you look after security or IT at a growing company, you almost certainly have some. In a 2025 Trend Micro study of more than 2,000 cybersecurity leaders, 74% said they had experienced a security incident because of unknown or unmanaged assets.
 
-Nobody did anything wrong, exactly. But that server is open to the internet, hasn't been patched since launch, and still holds the email addresses it collected. It isn't on anyone's list, so nobody is looking after it.
+It usually comes down to a gap in the asset inventory. A server, subdomain or cloud account that was never recorded doesn't get scanned, patched or assigned to anyone.
 
-That's shadow IT. If you look after security or IT at a growing company, you almost certainly have some. In a 2025 Trend Micro study of more than 2,000 cybersecurity leaders, 74% said they had experienced a security incident because of unknown or unmanaged assets.
+[AssetIQ](https://snapsec.co/discovery/assetiq?utm_source=blog&utm_medium=organic&utm_campaign=assetiq_day6&utm_content=intro), our asset inventory product, is built to close that gap. It pulls assets in from the tools you already use, puts them in one inventory, and flags the ones with no owner or no recent change.
 
 ## Where it hides
 
-Shadow IT is any system, service or account used for work that the security team doesn't know about. Some of it was even approved once, then forgotten.
+Some shadow IT was never approved. Some was approved once, then forgotten. Either way, it tends to turn up in the same four places.
 
 - **Cloud services.** An account one team opened to avoid waiting, or a storage bucket made for a single project.
 - **Forgotten applications.** Old campaign sites, retired portals, and the first version of an API that was meant to be replaced.
@@ -34,9 +34,7 @@ Chances are, nobody is checking on any of them.
 
 ## What happens when nobody is looking
 
-An unknown asset is dangerous because of everything that doesn't happen to it. Nobody patches it, tests it or watches it.
-
-The same pattern has caught out even Microsoft. In January 2024, the company disclosed that a state-backed group had reached some of its corporate email accounts. The way in was the third kind on that list: an old test account, outside production, without multifactor authentication. A legacy test application then gave the attackers a path to the mailboxes.
+When a system drops out of sight, its weaknesses stay open for as long as it keeps running. Even Microsoft has been caught out by an old, unprotected system. In January 2024, the company disclosed that a state-backed group had reached some of its corporate email accounts. The way in was the third kind on that list: an old test account, outside production, without multifactor authentication. A legacy test application then gave the attackers a path to the mailboxes.
 
 Attackers start with whatever they can reach, and forgotten systems are often the easiest way in. So the job is to find them first.
 
@@ -51,6 +49,8 @@ Attackers start with whatever they can reach, and forgotten systems are often th
 - Ask each team which AI tools they use. Ask, don't accuse, or you'll only hear about the approved ones.
 {: style="list-style: disc; padding-left: 1.4em; margin-bottom: 1.6em;"}
 
+*In AssetIQ:* domains and certificates are pulled in for you. Connect Google Workspace, and it lists the outside apps staff have linked there too.
+
 **Check what matters**
 
 - Is it still running, and can it be reached from the internet?
@@ -60,6 +60,8 @@ Attackers start with whatever they can reach, and forgotten systems are often th
 
 Then decide by risk. If it faces the internet, holds personal data and has no owner, deal with it today. If it's internal, holds nothing sensitive and has an owner, it can wait for the next review.
 
+*In AssetIQ:* filter the inventory by whether an asset is reachable, which environment it's in and whether it's still active.
+
 **Give it an owner**
 
 - Name one person or team for every asset. "IT" is too vague to help when something breaks.
@@ -68,13 +70,25 @@ Then decide by risk. If it faces the internet, holds personal data and has no ow
 - Look again when a project ends or someone who builds things leaves. That's when assets lose their owner.
 {: style="list-style: disc; padding-left: 1.4em; margin-bottom: 1.6em;"}
 
+*In AssetIQ:* set an accountable person or team on each asset, and see how many still have none.
+
 If you only have an hour this week, take the list you already have and add an owner to each line. **The lines you can't fill in are where to look first.**
 
 ## Keeping it up to date
 
-Doing this once is the easy part. The trouble is that most asset lists live in a spreadsheet, split across teams, and start going out of date the day they're finished. Then someone asks a simple question, like how many public IP addresses you have, and nobody can answer it with confidence. In the same Trend Micro study, 55% of organizations said they had no process for managing this risk continuously.
+Doing this once is the easy part. The trouble is that many asset lists live in a spreadsheet, split across teams, and start going out of date the day they're finished. Then someone asks a simple question, like how many public IP addresses you have, and nobody can answer it with confidence. In the same Trend Micro study, 55% of organizations said they had no process for managing this risk continuously.
 
-That's the problem we built AssetIQ around. It does the finding and the flagging, so your time goes on the decisions.
+AssetIQ replaces that spreadsheet. It does the finding and the flagging, so your time goes on the decisions.
+
+<table style="font-size: 15px;">
+<thead><tr><th style="padding: 12px 8px; text-align: left;"></th><th style="padding: 12px 8px; text-align: left;">Spreadsheet</th><th style="padding: 12px 8px; text-align: left;">AssetIQ</th></tr></thead>
+<tbody>
+<tr><td style="padding: 12px 8px;"><strong>Where assets come from</strong></td><td style="padding: 12px 8px;">Typed in by hand</td><td style="padding: 12px 8px;">Pulled in from connected tools and public sources</td></tr>
+<tr><td style="padding: 12px 8px;"><strong>Who owns them</strong></td><td style="padding: 12px 8px;">A column that goes out of date</td><td style="padding: 12px 8px;">A person or team, with gaps flagged</td></tr>
+<tr><td style="padding: 12px 8px;"><strong>Stale records</strong></td><td style="padding: 12px 8px;">Easy to miss</td><td style="padding: 12px 8px;">Flagged after 30 days without a change</td></tr>
+<tr><td style="padding: 12px 8px;"><strong>New assets</strong></td><td style="padding: 12px 8px;">Added when someone remembers</td><td style="padding: 12px 8px;">Alert when a new subdomain appears</td></tr>
+</tbody>
+</table>
 
 **It finds.** AssetIQ connects to what your teams already use, such as Cloudflare, GitHub, Google Workspace, Postman and Oracle Cloud, and to public sources like certificate logs. A server in a cloud it doesn't connect to directly can still show up through its domain name or certificate, and there's an agent for Linux, Windows and macOS machines.
 
@@ -82,13 +96,13 @@ That's the problem we built AssetIQ around. It does the finding and the flagging
 
 <p align="center"><em>Assets come from the services your teams already use.</em></p>
 
-**It checks.** Everything lands in one inventory, with a note of where it was found. You can filter by whether an asset is reachable, which environment it's in and whether it's still active. Records with no owner, or with no change in 30 days or more, are flagged for review. Some will be stable systems that rarely change. Others are the landing pages from two years ago. What data a system holds is still a question for a person.
+**It checks.** Everything lands in one inventory, and records with no owner, no priority or no recent change are flagged for review. Of the stale ones, some will be stable systems that rarely change. Others will be the forgotten ones you're looking for. What data a system holds is still a question for a person.
 
 ![AssetIQ Inventory Hygiene panel counting unowned assets, assets with missing criticality and stale records with no change in 30 days or more](/assets/images/shadow-it-assetiq-hygiene.png)
 
 <p align="center"><em>Records that need a decision: no owner, no priority, or no recent change.</em></p>
 
-**It gives each asset a home.** You assign a person or team, and you can set rules, such as an alert when a new subdomain appears. The next landing page then has a good chance of being noticed while someone still remembers why it's there.
+**It gives each asset a home.** You assign a person or team, and you can set rules, such as an alert when a new subdomain appears. That gives a new asset a good chance of getting an owner while someone still remembers why it was created.
 
 No tool will catch everything. If someone pays for a service with their own card and a personal email, an inventory won't see it, and that includes ours. What helps there is being the team people don't mind telling.
 
@@ -98,7 +112,7 @@ You'll probably never get to zero shadow IT, and that's fine. What makes the dif
 
 If you'd like to see how ownership connects to testing and fixing, we covered that in [the security tool sprawl problem](/security-tool-sprawl/).
 
-[See the unowned and stale records for yourself at demo.snapsec.co](https://demo.snapsec.co/?utm_source=blog&utm_medium=organic&utm_campaign=assetiq_day6&utm_content=end_cta)
+[See unowned and stale records in the AssetIQ demo](https://demo.snapsec.co/demo?utm_source=blog&utm_medium=organic&utm_campaign=assetiq_day6&utm_content=end_cta). Enter your name, company and work email, confirm the code, and you're in. Then open AssetIQ and look for Inventory Hygiene on the dashboard. No credit card needed.
 
 ## Frequently asked questions
 
